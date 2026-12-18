@@ -5,15 +5,16 @@ Gridkind sitesinden (`../gridkind-website`) uyarlandı: aynı tek betikli üreti
 rehber sayfası, ipucu demosu ve teknik/seviye verisi yok (yerine ana sayfada "Nasıl çalışır?" bölümü). Görünüm uygulamanın kendi
 paletinden. Bu belge siteyi sıfırdan bugünkü haline getirecek kadar eksiksiz tutulur; her değişiklik aynı turda buraya işlenir.
 
-> **Son güncelleme:** 18 Aralık 2026 (site yerelde kuruldu; repo henüz oluşturulmadı).
+> **Son güncelleme:** 18 Aralık 2026 (repo oluşturuldu, push edildi, Pages açıldı; site yayında).
 
 ## Yayın
 
-**Durum: repo GitHub'da OLUŞTURULMADI ve push EDİLMEDİ.** Yalnız yerelde `git init` yapıldı, commit yok. Kullanıcı yapacak.
+**Durum: yayında (18 Ara 2026).** Repo oluşturuldu, ilk commit push edildi, Pages `main` / `/ (root)` kaynağıyla açıldı;
+altı sayfa ve `assets/style.css` 200 dönüyor.
 
-- Repo (yapılacak): `https://github.com/git-muhammedunal/how-healthy-website`, **public** (ücretsiz hesapta Pages yalnız public
+- Repo: `https://github.com/git-muhammedunal/how-healthy-website`, **public** (ücretsiz hesapta Pages yalnız public
   repodan yayınlanır; uygulamanın kodu kendi reposunda kalır). Dal `main`.
-- Adımlar: GitHub'da boş public repo oluştur; klasörde `git add -A && git commit -m "Initial site" && git branch -M main &&
+- Kurulumda izlenen adımlar (yeniden kurmak için): GitHub'da boş public repo oluştur (README/.gitignore/lisans yok); klasörde `git add -A && git commit -m "Initial site" && git branch -M main &&
   git remote add origin https://github.com/git-muhammedunal/how-healthy-website.git && git push -u origin main`; sonra
   Settings → Pages → Source "Deploy from a branch" → `main` / `/ (root)`.
 - Adresler (App Store Connect'te İngilizce yerelleştirmeye İngilizce, Türkçeye Türkçe adres girilir):
@@ -100,7 +101,7 @@ Uygulamanın defter kağıdı görünümü (uygulama docs/06 §6.1); renkler `As
 
 ## Yapılacaklar
 
-- Repo oluşturma ve Pages açma (yukarıdaki adımlar, kullanıcı).
+- App Store Connect'e Privacy Policy, Support ve Marketing adreslerini girmek (kullanıcı).
 - App Store bağlantısı: yayından sonra pasif etiket gerçek bağlantı olur.
 - Ekran görüntüsü şeridi: App Store görselleri hazır olunca Gridkind'deki gibi eklenebilir.
 - Uygulamada Pro satın alma henüz kodlanmadı (uygulama §15); site Pro'yu planlanan haliyle anlatır, yayından önce uygulamayla eşleştir.
@@ -110,3 +111,6 @@ Uygulamanın defter kağıdı görünümü (uygulama docs/06 §6.1); renkler `As
 - **18 Ara 2026:** site kuruldu (koordinatör isteği). Gridkind düzeni korundu; rehber sayfası ve demo çıkarıldı, ana sayfada
   basit "Nasıl çalışır?" bölümü. Gridkind'in sabit koyu masa görünümü yerine uygulamanın krem/mint paleti ve prefers-color-scheme
   ile koyu mod. Fiyat yazılmadı. Ekran görüntüsü şeridi bu turda yok.
+- **18 Ara 2026:** yayınlandı. Kayıtlı git kimliği (ince ayarlı token) repo oluşturmaya ve Pages API'sine yetkili değil (403);
+  repo ve Pages ayarı tarayıcıdan (github.com/new, Settings → Pages) yapıldı, push git kimliğiyle. Sonraki güncellemeler
+  yalnız `git push` ister; Pages kendiliğinden yeniden yayınlar.
